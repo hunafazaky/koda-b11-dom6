@@ -5,9 +5,19 @@ div {
   align-items: center;
 }
 
-img {
-  width: 12px;
+button {
+  background-color: transparent;
+  border: 0;
   position: relative;
   right: 20px;
-  cursor: pointer;
+  width: fit-content;
+  padding: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button > img {
+  width: 12px;
 }
